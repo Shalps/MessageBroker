@@ -1,4 +1,4 @@
-package ru.netology.creditapplicationservice.DTO.event;
+package ru.netology.creditprocessingservice.event;
 
 import java.math.BigDecimal;
 
