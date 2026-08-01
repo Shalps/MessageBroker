@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CrudOperationsStateConfig">
+    <option name="configPaths">
+      <map>
+        <entry key="dto" value="ru.netology.creditapplicationservice.entity.CreditApplication" />
+        <entry key="repository" value="ru.netology.creditapplicationservice.repository.CreditApplicationRepository" />
+        <entry key="serviceProxy" value="ru.netology.creditapplicationservice.service.CreditApplicationService" />
+      </map>
+    </option>
+  </component>
+</project>

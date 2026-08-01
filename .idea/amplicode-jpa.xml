@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AmplicodeJpaIdeaProjectConfig" ddlActionDbType="postgres">
+    <option name="defaultUnitInitialized" value="true" />
+    <option name="renamerInitialized" value="true" />
+    <option name="snapshotDbValue" value="d0f27d0f-9da7-4d5c-aa3a-d0403362d758" />
+    <option name="reverseEngineeringLastDbConnectionId" value="d0f27d0f-9da7-4d5c-aa3a-d0403362d758__creditdb_public" />
+    <option name="reLastEntityCreationPackage" value="creditApplicationService/src/main/java/ru/netology/creditapplicationservice/entity" />
+    <option name="newEntityIdType" value="UUID" />
+    <option name="newEntityIdStrategy" value="UUID" />
+  </component>
+</project>

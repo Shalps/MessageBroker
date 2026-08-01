@@ -1,0 +1,30 @@
+server:
+  port: 8081
+
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      group-id: credit-processing-group-1
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        spring.json.trusted.packages: "*"
+        spring.json.type.mapping: ru.netology.creditapplicationservice.DTO.event.CreditApplicationEvent:ru.netology.creditprocessingservice.event.CreditApplicationEvent
+        spring.json.value.default.type: ru.netology.creditprocessingservice.event.CreditApplicationEvent
+
+
+rabbitmq:
+  host: localhost
+  port: 5672
+  username: guest
+  password: guest
+
+credit:
+  kafka:
+    topic: credit-applications
+  rabbitmq:
+    queue: credit-decisions-queue
+    exchange: credit-decisions-exchange
+    routing-key: credit.decision
